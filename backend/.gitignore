@@ -31,7 +31,7 @@ MANIFEST
 # Environment variables & secrets
 .env
 .env.*
-!.env.example
+.env.example
 
 # Uploaded documents & local runtime storage
 storage/uploads/*
